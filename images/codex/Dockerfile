@@ -3,7 +3,7 @@
 # Codex is Apache-2.0, so the CLI is baked in directly (redistribution is
 # permitted; we ship the required LICENSE + NOTICE). Its native binary runs on
 # musl, so this uses the small Alpine base.
-FROM node:24-alpine@sha256:116b800c3754b440ee0aa3ed2f20f5bf3d99a554bfd9adeea09ea8017f6e85f5
+FROM node:24-alpine@sha256:0b019592717d952c939500c73f855a8441f7b6d0b9ad4b4cdcaf086c7de477c4
 
 # Pinned by versions.json; overridden per build by CI.
 ARG CLI_VERSION=latest

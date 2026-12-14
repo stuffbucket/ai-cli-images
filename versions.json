@@ -1,16 +1,16 @@
 {
   "claude-code": {
-    "version": "2.1.325",
+    "version": "2.1.347",
     "base": "alpine",
     "image": "ai-cli-claude"
   },
   "copilot": {
-    "version": "1.0.112",
+    "version": "1.0.126",
     "base": "slim",
     "image": "ai-cli-copilot"
   },
   "codex": {
-    "version": "0.169.0",
+    "version": "0.177.4",
     "base": "alpine",
     "image": "ai-cli-codex"
   }
